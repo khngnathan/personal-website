@@ -311,7 +311,7 @@ ul.pubs li { margin-bottom: 1.3rem; }
    color + medium weight so it stands out without reading as a link. */
 .paward   { display: block; font-size: 0.92rem; font-weight: 600; color: var(--nav-accent); }
 /* Gold trophy after an award note. */
-.paward .trophy { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-left: 0.15em; color: #d4a017; fill: currentColor; }
+.paward .trophy { width: 1.4em; height: 1.4em; vertical-align: -0.3em; margin-left: 0.15em; color: #d4a017; fill: currentColor; }
 
 /* --------------- Footer --------------- */
 footer {
